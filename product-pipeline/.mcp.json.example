@@ -1,0 +1,11 @@
+{
+   "mcpServers": {
+      "dynamic-mockups": {
+         "command": "npx",
+         "args": ["-y", "@dynamic-mockups/mcp"],
+         "env": {
+            "DYNAMIC_MOCKUPS_API_KEY": "your-dynamic-mockups-api-key"
+         }
+      }
+   }
+}

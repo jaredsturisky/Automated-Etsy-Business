@@ -1,0 +1,5 @@
+google-genai
+pytrends
+python-dotenv
+requests
+pandas

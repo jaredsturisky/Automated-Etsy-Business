@@ -1,0 +1,16 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+.mcp.json
+!.mcp.json.example
+
+# OS
+.DS_Store
+Thumbs.db
